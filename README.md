@@ -54,15 +54,6 @@
 
 ---
 
-### 🏆 GitHub Trophies
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=hitJangra&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-  </a>
-</p>
-
----
-
 ### 📊 GitHub Analytics
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
