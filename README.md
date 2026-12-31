@@ -65,8 +65,10 @@
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=hitJangra&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hitJangra&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <br />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 </p>
 
 <p align="center">
