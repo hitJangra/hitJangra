@@ -78,8 +78,6 @@
 </p>
 
 <!-- Contribution Snake (uncomment after setting up the GitHub Action below) -->
-<!--
 <p align="center">
   <img src="https://raw.githubusercontent.com/hitJangra/hitJangra/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
--->
